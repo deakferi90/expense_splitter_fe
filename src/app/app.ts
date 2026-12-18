@@ -2,9 +2,10 @@
 import { Component, signal, OnInit } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { ExpenseApiService } from './services/expense-api';
+import {Dashboard} from './dashboard/dashboard'
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, Dashboard],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
